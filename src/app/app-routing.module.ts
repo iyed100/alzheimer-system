@@ -7,6 +7,7 @@ import { DoctorReportsComponent } from './doctor/doctor-reports.component';
 import { DoctorReportCreateComponent } from './doctor/doctor-report-create.component';
 import { DoctorPatientsComponent } from './doctor/doctor-patients.component';
 import { DoctorAppointmentsComponent } from './doctor/doctor-appointments.component';
+import { DoctorArticlesComponent } from './doctor/doctor-articles.component';
 import { MedicalAgendaComponent } from './doctor/medical-agenda.component';
 import { PatientDashboardComponent } from './patient/patient-dashboard.component';
 import { SoignantLayoutComponent } from './soignant/soignant-layout.component';
@@ -61,6 +62,7 @@ const routes: Routes = [
   { path: 'admin-dashboard', component: PlaceholderComponent, data: { title: 'Vue d\'ensemble', backLink: '/test' } },
   { path: 'admin-users', component: PlaceholderComponent, data: { title: 'Utilisateurs', backLink: '/test' } },
   { path: 'admin-settings', component: PlaceholderComponent, data: { title: 'Système', backLink: '/test' } },
+  { path: 'doctor-articles', component: DoctorArticlesComponent },
   { path: '**', redirectTo: '/test' }
 ];
 

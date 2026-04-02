@@ -102,6 +102,7 @@ export class SidebarComponent implements OnInit, OnChanges {
           { label: 'SIDEBAR.APPOINTMENTS', icon: '📅', route: '/doctor-appointments' },
           { label: 'SIDEBAR.REPORTS_ASSESSMENTS', icon: '📝', route: '/doctor-reports' },
           { label: 'SIDEBAR.CREATE_FOLLOW_UP_REPORT', icon: '📋', route: '/doctor-report-create' },
+          { label: 'SIDEBAR.ARTICLES', icon: '📚', route: '/doctor-articles' },
           { label: 'SIDEBAR.SETTINGS', icon: '⚙️', route: '/doctor-settings' }
         ];
         break;
